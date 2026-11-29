@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hyvoid.github.io/construction-project-management-excel/sitemap.xml

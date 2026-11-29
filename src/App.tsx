@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { 
   Plus, Trash2, Edit2, Check, X, Download, Upload, RefreshCw, 
-  TrendingUp, DollarSign, ShieldCheck, 
+  TrendingUp, DollarSign, ShieldCheck, Save, FolderOpen,
   FileSpreadsheet, AlertTriangle, ArrowUpRight, ArrowDownRight, Printer, Info
 } from 'lucide-react';
 import { 
@@ -21,6 +21,13 @@ import {
   generateCashFlowTimeline, 
   parseCSV 
 } from './utils';
+import {
+  DemoTopBar,
+  IntentConversionModal,
+  PostInteractionNudge,
+  FooterConversionStrip,
+  IntentModalTrigger,
+} from './components/ConversionCtas';
 
 export default function App() {
   // State initialization with localStorage fallback
@@ -59,6 +66,23 @@ export default function App() {
   const [activeTab, setActiveTab] = useState<string>('dashboard');
   const [successMessage, setSuccessMessage] = useState<string | null>(null);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
+  const [intentModalTrigger, setIntentModalTrigger] = useState<IntentModalTrigger | null>(null);
+  const [interactionCount, setInteractionCount] = useState<number>(0);
+  const [nudgeDismissed, setNudgeDismissed] = useState<boolean>(false);
+  const lastEditActionRef = useRef<{ key: string; ts: number }>({ key: '', ts: 0 });
+
+  const recordInteraction = (actionKey: string) => {
+    const now = Date.now();
+    if (
+      lastEditActionRef.current.key === actionKey &&
+      now - lastEditActionRef.current.ts < 3000
+    ) {
+      lastEditActionRef.current.ts = now;
+      return;
+    }
+    lastEditActionRef.current = { key: actionKey, ts: now };
+    setInteractionCount((count) => count + 1);
+  };
 
   // Auto-save logic
   useEffect(() => {
@@ -197,6 +221,7 @@ export default function App() {
         ...prev,
         actualCosts: [...prev.actualCosts, ...importedActuals]
       }));
+      recordInteraction('csv:actuals');
       triggerSuccess(`Successfully imported ${importedActuals.length} Actual Cost transactions! ${skippedCount > 0 ? `(Skipped ${skippedCount} invalid rows)` : ''}`);
 
     } else if (csvTarget === 'budget') {
@@ -252,6 +277,7 @@ export default function App() {
           budget: [...prev.budget, ...nonDuplicateImports]
         };
       });
+      recordInteraction('csv:budget');
     }
 
     setCsvText('');
@@ -287,6 +313,7 @@ export default function App() {
       }]
     }));
     setNewBudget({ costCode: '', category: '', originalBudget: '' });
+    recordInteraction(`budget:add:${newBudget.costCode.trim()}`);
     triggerSuccess("Budget category added successfully!");
   };
 
@@ -303,6 +330,7 @@ export default function App() {
       ...prev,
       budget: prev.budget.filter(b => b.costCode !== costCode)
     }));
+    recordInteraction(`budget:del:${costCode}`);
     triggerSuccess(`Budget cost code ${costCode} removed.`);
   };
 
@@ -330,6 +358,7 @@ export default function App() {
       }]
     }));
     setNewCO({ id: '', costCode: '', description: '', amount: '', status: 'Pending', date: '' });
+    recordInteraction(`co:add:${newCO.id.trim()}`);
     triggerSuccess("Change Order logged successfully!");
   };
 
@@ -338,6 +367,7 @@ export default function App() {
       ...prev,
       changeOrders: prev.changeOrders.map(co => co.id === id ? { ...co, status: nextStatus } : co)
     }));
+    recordInteraction(`co:status:${id}:${nextStatus}`);
     triggerSuccess(`Change Order ${id} status updated to ${nextStatus}.`);
   };
 
@@ -346,6 +376,7 @@ export default function App() {
       ...prev,
       changeOrders: prev.changeOrders.filter(co => co.id !== id)
     }));
+    recordInteraction(`co:del:${id}`);
     triggerSuccess(`Change order ${id} deleted.`);
   };
 
@@ -368,6 +399,7 @@ export default function App() {
       }]
     }));
     setNewActual({ date: '', costCode: '', description: '', amount: '' });
+    recordInteraction(`actual:add:${Date.now()}`);
     triggerSuccess("Actual expense record added.");
   };
 
@@ -376,6 +408,7 @@ export default function App() {
       ...prev,
       actualCosts: prev.actualCosts.filter(ac => ac.id !== id)
     }));
+    recordInteraction(`actual:del:${id}`);
     triggerSuccess("Expense record deleted.");
   };
 
@@ -416,6 +449,7 @@ export default function App() {
     });
 
     setNewBilling({ billingPeriod: '', cutOffDate: '', cumulativePercent: '' });
+    recordInteraction(`billing:add:${period}`);
     triggerSuccess(`Logged Billing Period ${period} & initialized Invoice INV-${period.toString().padStart(2, '0')}!`);
   };
 
@@ -429,6 +463,7 @@ export default function App() {
           return match ? parseInt(match[0], 10) !== period : true;
         })
       }));
+      recordInteraction(`billing:del:${period}`);
       triggerSuccess(`Billing Period ${period} deleted.`);
     }
   };
@@ -439,6 +474,7 @@ export default function App() {
       ...prev,
       clientReceipts: prev.clientReceipts.map(cr => cr.invoiceNo === invoiceNo ? { ...cr, amountReceived: amount } : cr)
     }));
+    recordInteraction(`receipt:${invoiceNo}`);
   };
 
   // 6. Holdback release Management
@@ -466,6 +502,7 @@ export default function App() {
     }));
 
     setNewRelease({ date: '', description: '', amount: '' });
+    recordInteraction(`release:add:${Date.now()}`);
     triggerSuccess("Holdback release transaction executed.");
   };
 
@@ -474,6 +511,7 @@ export default function App() {
       ...prev,
       holdbackReleases: prev.holdbackReleases.filter(hr => hr.id !== id)
     }));
+    recordInteraction(`release:del:${id}`);
     triggerSuccess("Release transaction cancelled.");
   };
 
@@ -492,6 +530,7 @@ export default function App() {
         return m;
       })
     }));
+    recordInteraction(`milestone:status:${id}:${status}`);
   };
 
   const [newMilestone, setNewMilestone] = useState({ name: '', targetDate: '' });
@@ -511,6 +550,7 @@ export default function App() {
       }]
     }));
     setNewMilestone({ name: '', targetDate: '' });
+    recordInteraction(`milestone:add:${Date.now()}`);
     triggerSuccess("New project milestone tracked.");
   };
 
@@ -519,6 +559,7 @@ export default function App() {
       ...prev,
       milestones: prev.milestones.filter(m => m.id !== id)
     }));
+    recordInteraction(`milestone:del:${id}`);
     triggerSuccess("Milestone removed from timeline.");
   };
 
@@ -554,57 +595,61 @@ export default function App() {
         </div>
       )}
 
-      {/* ── Sticky Nav Bar (56px) ── */}
-      <header className="sticky top-0 z-40 bg-white h-[56px] border-b border-[#E8E8E6] shadow-apple-nav">
-        <div className="max-w-[1400px] h-full mx-auto px-6 sm:px-10 flex items-center justify-between gap-6">
-          
-          {/* Brand Identity */}
-          <div className="flex flex-col sm:flex-row sm:items-baseline shrink-0">
-            <span className="font-heading-style text-[19px] font-bold tracking-[-0.01em] text-[#051C2C] whitespace-nowrap">
-              Theseus Workshop
-            </span>
-            <span className="text-[11px] font-medium text-[#888888] sm:border-l sm:border-[#E8E8E6] sm:pl-2.5 sm:ml-2.5 whitespace-nowrap">
-              construction-project-management-excel
-            </span>
+      {/* ── Sticky Top Stack: Layer 1 Demo Bar + 56px Nav Bar ── */}
+      <div className="sticky top-0 z-40 print:hidden">
+        <DemoTopBar />
+
+        <header className="bg-white h-[56px] border-b border-[#E8E8E6] shadow-apple-nav">
+          <div className="max-w-[1400px] h-full mx-auto px-6 sm:px-10 flex items-center justify-between gap-6">
+            
+            {/* Brand Identity */}
+            <div className="flex flex-col sm:flex-row sm:items-baseline shrink-0">
+              <span className="font-heading-style text-[19px] font-bold tracking-[-0.01em] text-[#051C2C] whitespace-nowrap">
+                Theseus Workshop
+              </span>
+              <span className="text-[11px] font-medium text-[#888888] sm:border-l sm:border-[#E8E8E6] sm:pl-2.5 sm:ml-2.5 whitespace-nowrap">
+                construction-project-management-excel
+              </span>
+            </div>
+
+            {/* Navigation Tab selection */}
+            <nav className="flex h-full items-center overflow-x-auto">
+              {[
+                { id: 'dashboard', label: 'Dashboard' },
+                { id: 'setup', label: 'Setup' },
+                { id: 'budget', label: 'Budget & Actuals' },
+                { id: 'change-orders', label: 'Change Orders' },
+                { id: 'progress', label: 'Progress & Milestones' },
+                { id: 'receipts', label: 'Client Invoices' },
+                { id: 'holdback', label: 'Holdback Account' },
+                { id: 'cashflow', label: 'Cash Flow Timeline' },
+                { id: 'invoice', label: 'Voucher' },
+              ].map((tab) => {
+                const isActive = activeTab === tab.id;
+                return (
+                  <button
+                    key={tab.id}
+                    onClick={() => setActiveTab(tab.id)}
+                    id={`nav-tab-${tab.id}`}
+                    className={`h-full px-2.5 lg:px-3 flex items-center border-b-2 text-[13px] font-medium tracking-wide whitespace-nowrap shrink-0 transition-all duration-150 cursor-pointer ${
+                      isActive 
+                      ? 'border-[#2251FF] text-[#051C2C]' 
+                      : 'border-transparent text-[#888888] hover:text-[#051C2C]'
+                    }`}
+                  >
+                    <span>{tab.label}</span>
+                  </button>
+                );
+              })}
+            </nav>
+
           </div>
+        </header>
+      </div>
 
-          {/* Navigation Tab selection */}
-          <nav className="flex h-full items-center overflow-x-auto">
-            {[
-              { id: 'dashboard', label: 'Dashboard' },
-              { id: 'setup', label: 'Setup' },
-              { id: 'budget', label: 'Budget & Actuals' },
-              { id: 'change-orders', label: 'Change Orders' },
-              { id: 'progress', label: 'Progress & Milestones' },
-              { id: 'receipts', label: 'Client Invoices' },
-              { id: 'holdback', label: 'Holdback Account' },
-              { id: 'cashflow', label: 'Cash Flow Timeline' },
-              { id: 'invoice', label: 'Voucher' },
-            ].map((tab) => {
-              const isActive = activeTab === tab.id;
-              return (
-                <button
-                  key={tab.id}
-                  onClick={() => setActiveTab(tab.id)}
-                  id={`nav-tab-${tab.id}`}
-                  className={`h-full px-2.5 lg:px-3 flex items-center border-b-2 text-[13px] font-medium tracking-wide whitespace-nowrap shrink-0 transition-all duration-150 cursor-pointer ${
-                    isActive 
-                    ? 'border-[#2251FF] text-[#051C2C]' 
-                    : 'border-transparent text-[#888888] hover:text-[#051C2C]'
-                  }`}
-                >
-                  <span>{tab.label}</span>
-                </button>
-              );
-            })}
-          </nav>
-
-        </div>
-      </header>
-
-      {/* ── Sub-header Actions Toolbar (SaaS Utility Belt) ── */}
-      <section className="bg-white border-b border-[#E8E8E6] py-3.5 px-6 sm:px-10">
-        <div className="max-w-[1400px] mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+      {/* ── Sub-header Actions Toolbar (SaaS Utility Belt + High-Intent Triggers) ── */}
+      <section className="bg-white border-b border-[#E8E8E6] py-3.5 px-6 sm:px-10 print:hidden">
+        <div className="max-w-[1400px] mx-auto flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4">
           <div>
             <div className="text-[11px] font-bold uppercase tracking-wider text-[#888888]">Active CM Environment</div>
             <h1 className="font-heading-style text-xl font-bold text-[#051C2C] tracking-tight">
@@ -612,9 +657,9 @@ export default function App() {
             </h1>
           </div>
 
-          <div className="flex flex-wrap items-center gap-2.5">
+          <div className="flex flex-wrap items-center gap-2">
             {/* Auto-saved notification */}
-            <div className="text-right mr-2 hidden sm:block">
+            <div className="text-right mr-1.5 hidden xl:block">
               <div className="text-[10px] text-[#888888] font-semibold tracking-wider uppercase">Persistence State</div>
               <div className="text-xs text-emerald-600 font-medium flex items-center gap-1 justify-end">
                 <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
@@ -622,11 +667,41 @@ export default function App() {
               </div>
             </div>
 
-            {/* Backups Upload triggers */}
+            {/* Layer 2 High-Intent Excel Conversion Triggers */}
+            <button
+              type="button"
+              onClick={() => setIntentModalTrigger('export')}
+              className="px-3 py-1.5 rounded bg-[#2251FF] hover:bg-[#1A40D6] text-white text-xs font-semibold tracking-wide flex items-center gap-1.5 shadow-apple-sm transition-all duration-150 active:scale-95 cursor-pointer"
+            >
+              <FileSpreadsheet size={13} />
+              <span>Export to .xlsx</span>
+            </button>
+
+            <button
+              type="button"
+              onClick={() => setIntentModalTrigger('save')}
+              className="px-3 py-1.5 rounded border border-[#2251FF]/30 bg-[#2251FF]/[0.04] hover:bg-[#2251FF]/[0.08] text-[#051C2C] text-xs font-semibold tracking-wide flex items-center gap-1.5 shadow-apple-sm transition-all duration-150 active:scale-95 cursor-pointer"
+            >
+              <Save size={13} className="text-[#2251FF]" />
+              <span>Save My Project</span>
+            </button>
+
+            <button
+              type="button"
+              onClick={() => setIntentModalTrigger('own-data')}
+              className="px-3 py-1.5 rounded border border-[#2251FF]/30 bg-[#2251FF]/[0.04] hover:bg-[#2251FF]/[0.08] text-[#051C2C] text-xs font-semibold tracking-wide flex items-center gap-1.5 shadow-apple-sm transition-all duration-150 active:scale-95 cursor-pointer"
+            >
+              <FolderOpen size={13} className="text-[#2251FF]" />
+              <span>Use My Own Data</span>
+            </button>
+
+            <span className="hidden sm:inline-block h-5 w-px bg-[#E8E8E6] mx-0.5" aria-hidden="true" />
+
+            {/* Local Browser Demo Utilities */}
             <button 
               onClick={handleExportBackup}
               title="Export complete system state backup file (.json)"
-              className="px-3 py-1.5 rounded bg-[#051C2C] hover:bg-slate-800 text-white text-xs font-semibold tracking-wide flex items-center gap-1.5 shadow-apple-sm transition-all duration-150 active:scale-95"
+              className="px-2.5 py-1.5 rounded bg-[#051C2C] hover:bg-slate-800 text-white text-xs font-semibold tracking-wide flex items-center gap-1.5 shadow-apple-sm transition-all duration-150 active:scale-95 cursor-pointer"
             >
               <Download size={13} />
               <span>Export Backup</span>
@@ -635,7 +710,7 @@ export default function App() {
             <button 
               onClick={() => fileInputRef.current?.click()}
               title="Upload full system state JSON file"
-              className="px-3 py-1.5 rounded border border-[#E8E8E6] hover:bg-slate-50 text-[#051C2C] text-xs font-semibold tracking-wide flex items-center gap-1.5 shadow-apple-sm transition-all duration-150 active:scale-95"
+              className="px-2.5 py-1.5 rounded border border-[#E8E8E6] hover:bg-slate-50 text-[#051C2C] text-xs font-semibold tracking-wide flex items-center gap-1.5 shadow-apple-sm transition-all duration-150 active:scale-95 cursor-pointer"
             >
               <Upload size={13} />
               <span>Import Backup</span>
@@ -651,7 +726,7 @@ export default function App() {
             {/* Bulk CSV Imports */}
             <button 
               onClick={() => setCsvTarget('actuals')}
-              className="px-3 py-1.5 rounded border border-[#E8E8E6] hover:bg-slate-50 text-[#051C2C] text-xs font-semibold tracking-wide flex items-center gap-1.5 shadow-apple-sm transition-all"
+              className="px-2.5 py-1.5 rounded border border-[#E8E8E6] hover:bg-slate-50 text-[#051C2C] text-xs font-semibold tracking-wide flex items-center gap-1.5 shadow-apple-sm transition-all cursor-pointer"
             >
               <FileSpreadsheet size={13} className="text-[#2251FF]" />
               <span>Import CSV</span>
@@ -661,10 +736,10 @@ export default function App() {
             <button 
               onClick={handleResetData}
               title="Reset Data (Restore initial workbook data)"
-              className="p-1.5 rounded border border-rose-200 hover:bg-rose-50 text-[#D32F2F] text-xs font-semibold tracking-wide flex items-center gap-1.5 shadow-apple-sm transition-all duration-150 active:scale-95"
+              className="p-1.5 rounded border border-rose-200 hover:bg-rose-50 text-[#D32F2F] text-xs font-semibold tracking-wide flex items-center gap-1.5 shadow-apple-sm transition-all duration-150 active:scale-95 cursor-pointer"
             >
               <RefreshCw size={13} />
-              <span className="hidden lg:inline">Reset Data</span>
+              <span className="hidden 2xl:inline">Reset Data</span>
             </button>
           </div>
         </div>
@@ -726,6 +801,12 @@ export default function App() {
           </div>
         </div>
       )}
+
+      {/* ── Layer 2: Intent-Triggered Excel Conversion Modal ── */}
+      <IntentConversionModal
+        trigger={intentModalTrigger}
+        onClose={() => setIntentModalTrigger(null)}
+      />
 
       {/* ── Main Application Stage ── */}
       <main className="flex-grow py-8 px-6 sm:px-10 max-w-[1400px] w-full mx-auto animate-fade-up">
@@ -877,6 +958,12 @@ export default function App() {
 
             </div>
 
+            {/* Layer 3: Post-Interaction Inline Nudge (appears after 2+ edits) */}
+            <PostInteractionNudge
+              visible={interactionCount >= 2 && !nudgeDismissed}
+              onDismiss={() => setNudgeDismissed(true)}
+            />
+
             {/* Visual Progress Billing S-Curve Chart and Recent Milestones Side-by-Side */}
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
               
@@ -963,10 +1050,13 @@ export default function App() {
                     type="text" 
                     className="w-full px-3 py-2 rounded border border-[#E8E8E6] text-xs bg-[#FFFDE7] focus:outline-none focus:ring-1 focus:ring-[#2251FF]"
                     value={state.projectSetup.projectName}
-                    onChange={(e) => setState(prev => ({
-                      ...prev,
-                      projectSetup: { ...prev.projectSetup, projectName: e.target.value }
-                    }))}
+                    onChange={(e) => {
+                      recordInteraction('setup:projectName');
+                      setState(prev => ({
+                        ...prev,
+                        projectSetup: { ...prev.projectSetup, projectName: e.target.value }
+                      }));
+                    }}
                   />
                 </div>
 
@@ -976,10 +1066,13 @@ export default function App() {
                     type="text" 
                     className="w-full px-3 py-2 rounded border border-[#E8E8E6] text-xs bg-[#FFFDE7] focus:outline-none focus:ring-1 focus:ring-[#2251FF]"
                     value={state.projectSetup.clientName}
-                    onChange={(e) => setState(prev => ({
-                      ...prev,
-                      projectSetup: { ...prev.projectSetup, clientName: e.target.value }
-                    }))}
+                    onChange={(e) => {
+                      recordInteraction('setup:clientName');
+                      setState(prev => ({
+                        ...prev,
+                        projectSetup: { ...prev.projectSetup, clientName: e.target.value }
+                      }));
+                    }}
                   />
                 </div>
               </div>
@@ -991,10 +1084,13 @@ export default function App() {
                     type="text" 
                     className="w-full px-3 py-2 rounded border border-[#E8E8E6] text-xs bg-[#FFFDE7] focus:outline-none focus:ring-1 focus:ring-[#2251FF]"
                     value={state.projectSetup.contractorName}
-                    onChange={(e) => setState(prev => ({
-                      ...prev,
-                      projectSetup: { ...prev.projectSetup, contractorName: e.target.value }
-                    }))}
+                    onChange={(e) => {
+                      recordInteraction('setup:contractorName');
+                      setState(prev => ({
+                        ...prev,
+                        projectSetup: { ...prev.projectSetup, contractorName: e.target.value }
+                      }));
+                    }}
                   />
                 </div>
 
@@ -1004,10 +1100,13 @@ export default function App() {
                     type="date" 
                     className="w-full px-3 py-2 rounded border border-[#E8E8E6] text-xs bg-[#FFFDE7] focus:outline-none focus:ring-1 focus:ring-[#2251FF]"
                     value={state.projectSetup.startDate}
-                    onChange={(e) => setState(prev => ({
-                      ...prev,
-                      projectSetup: { ...prev.projectSetup, startDate: e.target.value }
-                    }))}
+                    onChange={(e) => {
+                      recordInteraction('setup:startDate');
+                      setState(prev => ({
+                        ...prev,
+                        projectSetup: { ...prev.projectSetup, startDate: e.target.value }
+                      }));
+                    }}
                   />
                 </div>
               </div>
@@ -1022,10 +1121,13 @@ export default function App() {
                       step="0.01"
                       className="w-full pl-6 pr-3 py-2 rounded border border-[#E8E8E6] text-xs bg-[#FFFDE7] font-semibold text-[#051C2C] focus:outline-none focus:ring-1 focus:ring-[#2251FF]"
                       value={state.projectSetup.originalContractSum}
-                      onChange={(e) => setState(prev => ({
-                        ...prev,
-                        projectSetup: { ...prev.projectSetup, originalContractSum: parseFloat(e.target.value) || 0 }
-                      }))}
+                      onChange={(e) => {
+                        recordInteraction('setup:originalContractSum');
+                        setState(prev => ({
+                          ...prev,
+                          projectSetup: { ...prev.projectSetup, originalContractSum: parseFloat(e.target.value) || 0 }
+                        }));
+                      }}
                     />
                   </div>
                 </div>
@@ -1040,10 +1142,13 @@ export default function App() {
                       max="100"
                       className="w-full pr-7 pl-3 py-2 rounded border border-[#E8E8E6] text-xs bg-[#FFFDE7] focus:outline-none focus:ring-1 focus:ring-[#2251FF]"
                       value={state.projectSetup.holdbackRate * 100}
-                      onChange={(e) => setState(prev => ({
-                        ...prev,
-                        projectSetup: { ...prev.projectSetup, holdbackRate: (parseFloat(e.target.value) || 0) / 100 }
-                      }))}
+                      onChange={(e) => {
+                        recordInteraction('setup:holdbackRate');
+                        setState(prev => ({
+                          ...prev,
+                          projectSetup: { ...prev.projectSetup, holdbackRate: (parseFloat(e.target.value) || 0) / 100 }
+                        }));
+                      }}
                     />
                     <span className="absolute right-3 top-2 text-xs text-slate-400 font-semibold">%</span>
                   </div>
@@ -1056,10 +1161,13 @@ export default function App() {
                       type="number" 
                       className="w-full pr-12 pl-3 py-2 rounded border border-[#E8E8E6] text-xs bg-[#FFFDE7] focus:outline-none focus:ring-1 focus:ring-[#2251FF]"
                       value={state.projectSetup.paymentTermDays}
-                      onChange={(e) => setState(prev => ({
-                        ...prev,
-                        projectSetup: { ...prev.projectSetup, paymentTermDays: parseInt(e.target.value, 10) || 0 }
-                      }))}
+                      onChange={(e) => {
+                        recordInteraction('setup:paymentTermDays');
+                        setState(prev => ({
+                          ...prev,
+                          projectSetup: { ...prev.projectSetup, paymentTermDays: parseInt(e.target.value, 10) || 0 }
+                        }));
+                      }}
                     />
                     <span className="absolute right-3 top-2 text-[10px] text-slate-400 font-semibold">Days</span>
                   </div>
@@ -2189,10 +2297,22 @@ export default function App() {
           </div>
         )}
 
+        {activeTab !== 'dashboard' && (
+          <div className="mt-6">
+            <PostInteractionNudge
+              visible={interactionCount >= 2 && !nudgeDismissed}
+              onDismiss={() => setNudgeDismissed(true)}
+            />
+          </div>
+        )}
+
       </main>
 
+      {/* ── Layer 4: Footer Conversion Strip ── */}
+      <FooterConversionStrip />
+
       {/* ── Footer Branding & Data Privacy Notice ── */}
-      <footer className="bg-white border-t border-[#E8E8E6] py-5 text-[#888888] text-xs">
+      <footer className="bg-white border-t border-[#E8E8E6] py-5 text-[#888888] text-xs print:hidden">
         <div className="max-w-[1400px] mx-auto px-6 sm:px-10 flex flex-col sm:flex-row items-center justify-between gap-3">
           <p className="text-left text-[12px] text-[#888888]">
             All data in this tool is stored in your browser's localStorage. The page itself does not retain any user data.
