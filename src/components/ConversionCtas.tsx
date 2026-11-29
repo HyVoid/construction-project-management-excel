@@ -45,9 +45,9 @@ export function trackCtaClick(placement: string, destination: string) {
  */
 export function DemoTopBar() {
   return (
-    <div className="bg-[#051C2C] text-white border-b border-white/10 print:hidden">
+    <div className="bg-[#F5F5F2] text-[#051C2C] border-b border-[#E8E8E6] print:hidden">
       <div className="max-w-[1400px] min-h-[46px] mx-auto px-6 sm:px-10 py-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
-        <p className="text-[12px] text-white/85 leading-snug">
+        <p className="text-[12px] text-[#051C2C]/80 leading-snug">
           <span className="inline-block w-1.5 h-1.5 rounded-full bg-[#2251FF] mr-2 align-middle" />
           <span className="hidden md:inline">
             Live Demo (sample data resets on refresh). Run real projects offline in Excel.
@@ -63,7 +63,7 @@ export function DemoTopBar() {
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => trackCtaClick('top_bar_docs', CTA_URLS.docsGuide)}
-            className="text-[12px] font-medium text-white/75 hover:text-white transition-colors underline underline-offset-4 decoration-white/30 hover:decoration-white"
+            className="text-[12px] font-medium text-[#051C2C]/70 hover:text-[#051C2C] transition-colors underline underline-offset-4 decoration-[#051C2C]/25 hover:decoration-[#051C2C]"
           >
             Docs &amp; Guide
           </a>
@@ -73,7 +73,7 @@ export function DemoTopBar() {
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => trackCtaClick('top_bar_cta', CTA_URLS.topBar)}
-            className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-md bg-[#2251FF] hover:bg-[#1A40D6] text-white text-[12px] font-semibold tracking-wide transition-colors shadow-sm whitespace-nowrap"
+            className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-md bg-[#2251FF] hover:bg-[#1A40D6] text-white text-[12px] font-semibold tracking-wide transition-colors shadow-apple-sm whitespace-nowrap"
           >
             <span>Get the Offline Excel Workbook</span>
             <ArrowRight size={13} />
