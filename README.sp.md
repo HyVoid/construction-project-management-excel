@@ -1,459 +1,329 @@
 [ 🌐 عربي ](README.ar.md) | [ 🇩🇪 Deutsch ](README.de.md) | [ 🇫🇷 Français ](README.fr.md) | [ 🇳🇱 Nederlands ](README.nl.md) | [ 🇪🇸 Español ](README.sp.md) | [ 🇬🇧 English ](README.md)
 
-# Plantilla Excel de Gestión de Proyectos de Construcción y Flujo de Caja (Demo Web Gratuita) — Presupuesto de Proyecto Único, Facturación por Avance SOV y Control de Retainage
+# Construction Project Management & Cash Flow Excel Template (Free Web Demo) — Single-Project Budget, SOV Progress Billing, Retainage & Change Order Control
 
 [![Licencia: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
-![Libro Excel: Compra Única](https://img.shields.io/badge/Excel%20Workbook-One--Time%20Purchase-1E3A8A.svg)
-![Demo Interactiva: Gratuita en el Navegador](https://img.shields.io/badge/Web%20Demo-Free%20in%20Browser-217346.svg)
-![Garantía: Devolución del Dinero en 30 Días](https://img.shields.io/badge/Guarantee-30--Day%20Money--Back-D97706.svg)
+![Libro de Excel: compra única](https://img.shields.io/badge/Excel%20Workbook-One--Time%20Purchase-1E3A8A.svg)
+![Demo interactiva: aplicación web gratuita](https://img.shields.io/badge/Web%20Demo-Free%20in%20Browser-217346.svg)
+![Garantía: devolución del dinero en 30 días](https://img.shields.io/badge/Guarantee-30--Day%20Money--Back-D97706.svg)
 
-<img width="1670" height="790" alt="Construction Project Management & Cash Flow Excel Dashboard Preview" src="https://github.com/user-attachments/assets/69464cda-96d1-42d0-b487-16a2776d7e7d" />
+<img width="1670" height="790" alt="Vista previa del panel de Excel de gestión de proyectos de construcción y flujo de caja" src="https://github.com/user-attachments/assets/69464cda-96d1-42d0-b487-16a2776d7e7d" />
 
-**Deja de gestionar obras de millones de dólares con hojas de cálculo dispersas y notas mentales.** Este **Libro Excel de Gestión de Construcción y Flujo de Caja de Proyecto Único** plug-and-play reúne tu **presupuesto, Cost Codes, Change Orders (VOs), facturación por avance (Schedule of Values / estilo AIA), Retainage, cuentas por pagar a subcontratistas y pronóstico continuo de flujo de caja** en un solo centro de comando limpio y sin conexión—diseñado para gerentes de proyecto hands-on, contratistas generales y equipos QS que quieren control de nivel ejecutivo sin pagar $10,000/año por software ERP.
+**Gestiona tu proyecto de construcción con la claridad financiera de una gran empresa—sin pagar $10,000/año por software ERP corporativo ni necesitar un título en contabilidad.**
 
-> ### Dos formas de empezar hoy mismo
+Ya sea que gestiones una renovación de $200K o una obra comercial de $5M, este **libro de Excel de gestión de construcción y flujo de caja para proyecto único** listo para usar reúne tu **presupuesto, códigos de coste, órdenes de cambio (VOs), facturación por avance (Schedule of Values / SOV), retención (holdback), cuentas por pagar a subcontratistas y la previsión rodante de flujo de caja** en un único centro de mando limpio y sin conexión. Diseñado para contratistas prácticos, constructores en crecimiento y jefes de obra que llevan varias responsabilidades y quieren cifras fiables en 60 segundos.
+
+> ### Empieza aquí: pruébalo gratis o consigue el libro de Excel completo sin conexión
 >
-> - 📥 **Obtén el Libro de Control Excel Completo Sin Conexión (Compra Única · Garantía de Devolución del Dinero de 30 Días Sin Preguntas):** [**Descarga el Libro Excel Completo de Gestión de Proyectos de Construcción y Flujo de Caja en Theseus Workshop**](https://www.theseusworkshop.com/l/ftbvja?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=construction-project-management) — un sistema `.xlsx` desbloqueado con tablas automatizadas, dashboards y pronóstico de flujo de caja. Reutilizable en proyectos ilimitados, 100% de privacidad local, cero tarifas SaaS recurrentes.
-> - 🌐 **Prueba Primero el Dashboard en Vivo (Demo 100% Gratuita en el Navegador · Sin Registro):** [**Lanza la Demo Web Gratuita de Control de Proyectos de Construcción**](https://hyvoid.github.io/construction-project-management-excel/) para explorar el dashboard de KPIs y la lógica financiera al instante en tu navegador.
-> - 🎁 **¿Nuevo en Theseus Workshop y Quieres Probar Gratis un Archivo Excel Sin Conexión Primero?** Descarga nuestra [**Plantilla Excel Gratuita Mensual de CVR & Accruals de Construcción ($0+ Paga lo Que Quieras)**](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=paid_pm_readme_crosslink) para probar la calidad plug-and-play de nuestros Excel en tu propia computadora antes de pasar al sistema completo de control de proyectos.
+> - 🌐 **Explora primero la lógica en directo (demo 100% gratuita en el navegador · sin registro):** [**Lanza la demo web interactiva**](https://hyvoid.github.io/construction-project-management-excel/) para recorrer el panel ejecutivo y ver cómo se conectan en tiempo real el presupuesto, la facturación y el flujo de caja.
+> - 👀 **Revisa primero la disposición de la hoja:** [**Ver la vista previa en vivo de Google Sheets**](https://docs.google.com/spreadsheets/d/1TyXGVYvJSKLi2AHYJjCC-MMfILjwhHcE/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true) para comprobar la estructura de pestañas antes de descargar.
+> - 📥 **Consigue el libro de Excel completo sin conexión (compra única · garantía de devolución de 30 días):** [**Descárgalo en Theseus Workshop**](https://www.theseusworkshop.com/l/ftbvja?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=construction-project-management) — sistema `.xlsx` desbloqueado, reutilizable en proyectos ilimitados, privacidad local al 100%, cero cuotas SaaS recurrentes y mantenimiento continuo.
 
 ---
 
-## Cómo Este Sistema de Pago Mejora Tu Flujo de Trabajo (Complementa Nuestra Plantilla Gratuita de CVR)
+## Por qué los proyectos de construcción "rentables" se quedan sin efectivo (4 puntos ciegos que atrapan a contratistas en crecimiento)
 
-Si ya descargaste nuestra **Plantilla Gratuita Mensual de CVR & Accruals**, ya sabes cómo detectar fugas de utilidad ocultas al cierre de mes. **Este libro es el siguiente paso**: tu centro de comando operativo del día a día que mantiene presupuestos, facturación, Retainage y flujo de caja del proyecto bajo control desde la adjudicación del contrato hasta el cierre final.
+Si alguna vez has terminado un mes ajetreado en obra, mirado tu cuenta bancaria y pensado *"Espera—facturamos a tiempo y nuestra oferta tenía un margen saludable, ¿por qué el dinero está de repente apretado?"*, no estás solo.
 
-| Lo Que Necesitas Controlar | Plantilla Gratuita Mensual de CVR & Accruals (*Diagnóstico de Fin de Mes*) | **Este Libro: Control de Gestión y Flujo de Caja de Proyecto Único** (*Sistema de Ciclo de Vida Completo*) |
-|---|---|---|
-| **Función Principal** | Conciliar la realidad de utilidades al cierre de mes, accruals de obra no facturados y desviación de margen del EAC | Ejecutar el control diario/semanal de presupuesto, facturación por avance, Retainage, pagos y flujo de caja |
-| **Contrato y Change Orders** | Pondera por riesgo las reclamaciones de Variation Orders pendientes al corte | Da seguimiento al contrato original, VOs aprobados, valor revisado del contrato y saldo restante |
-| **Presupuesto y Cost Codes** | Conciliación de costos a nivel de paquete | Seguimiento completo de **Cost Code (compatible con CSI MasterFormat)**: presupuesto vs. comprometido vs. real |
-| **Facturación por Avance (SOV) y Retainage** | Utiliza ingresos certificados como entrada | Automatiza **Schedule of Values (SOV), solicitudes de pago por avance, retenciones (holdbacks) y cuentas por cobrar** |
-| **Flujo de Caja y Runway de Liquidez** | Se enfoca en la salud de margen y accruals | Fusiona **cobros del cliente vs. pagos programados a subcontratistas** en un pronóstico continuo de caja |
-| **Mejor Momento de Uso** | Cerrar el mes y auditar utilidades antes de las revisiones de dirección | Gestionar las finanzas de obra activa cada semana para que nunca te quedes sin caja ni pierdas el control de la facturación |
+En la construcción, **el beneficio contable y el flujo de caja real no avanzan a la misma velocidad**. La mayoría de los equipos pequeños y medianos dependen de hojas de cálculo desconectadas o de software contable básico que solo te dice lo que *ya ocurrió*. Cuando el problema aparece en tu saldo bancario, ya has perdido capacidad de reacción.
 
----
+Estos son los **4 puntos ciegos del sector** detrás de casi toda crisis de liquidez de los pequeños contratistas—y las reglas comerciales integradas en este libro para detectarlos automáticamente:
 
-## El Concepto Central: Control a Nivel de Proyecto vs. Hinchazón Empresarial
+### 1. El punto ciego del "contrato estático" (desvío de órdenes de cambio)
+- **Lo que suele ocurrir:** Sigues midiendo el avance del proyecto y el presupuesto restante frente al *valor contractual firmado original*—incluso después de que se hayan aprobado varias modificaciones/órdenes de cambio del cliente.
+- **Por qué duele:** Tu porcentaje de avance, margen de beneficio y saldo de facturación restante se desvían silenciosamente de la realidad. O facturas de menos al cliente o crees que te has pasado de presupuesto cuando en realidad no es así.
+- **La regla del sector integrada:** El valor contractual original y las órdenes de cambio aprobadas (VOs) quedan vinculados en un **valor contractual revisado** dinámico (`Original Contract + Approved VOs`). Las modificaciones pendientes permanecen aisladas hasta su firma—así nunca gastas dinero que aún no has ganado legalmente.
 
-La mayoría de las plataformas comerciales de construcción (como Procore, Buildertrend o CMiC) están diseñadas para la administración de TI empresarial. Obligan a equipos pequeños y medianos a pagar suscripciones anuales elevadas y navegar menús interminables de permisos solo para responder una pregunta urgente:
+### 2. El punto ciego "factura = efectivo" (la trampa de la retención)
+- **Lo que suele ocurrir:** Presentas una certificación de avance de $100,000 (Schedule of Values / SOV) y cuentas mentalmente esos $100,000 como efectivo entrante para pagar a los subcontratistas el mes que viene.
+- **Por qué duele:** Según los contratos de construcción estándar, los clientes aplican **retención (holdback)**—normalmente 5%–10% de cada certificado de avance—hasta la finalización sustancial o la liquidación final. Tratar *la facturación certificada* como *efectivo cobrable* abre silenciosamente un agujero del 10% en tus fondos operativos mensuales.
+- **La regla del sector integrada:** Cada certificación de avance se divide automáticamente en **valor certificado**, **retención acumulada retenida** y **crédito neto cobrable** (`Certified Amount − Retainage − Prior Receipts`). Planificas tus facturas en torno al dinero que *realmente puedes cobrar*, no a ingresos de papel.
 
-> **"¿Este proyecto específico está dentro del presupuesto, correctamente facturado y con flujo de caja positivo ahora mismo?"**
+### 3. El punto ciego del "saldo bancario" (coste comprometido vs. coste pagado)
+- **Lo que suele ocurrir:** Compruebas el coste del trabajo sumando las facturas de subcontratistas que *ya has pagado* y comparándolas con el presupuesto.
+- **Por qué duele:** Las facturas llegan 30–60 días *después* de firmar un pedido o un contrato de subcontratación. Mirar solo los costes pagados es como conducir mirando por el espejo retrovisor: descubres los sobrecostes semanas después de estar ya obligado a pagarlos.
+- **La regla del sector integrada:** Cada oficio o **código de coste** sigue tres cifras lado a lado: **presupuesto revisado**, **coste comprometido** (contratos/pedidos firmados) y **coste real incurrido**—advirtiéndote de fugas de presupuesto *antes* de firmar el siguiente paquete de trabajo.
 
-Este **rastreador financiero de construcción** elimina la complejidad empresarial y se enfoca 100% en la **claridad de un solo proyecto**:
-
-**Un contrato principal. Un presupuesto de costos de obra. Un registro de Change Orders. Un motor de facturación por avance SOV y Retainage. Un pronóstico continuo de flujo de caja.**
-
-No necesitas un departamento contable corporativo ni meses de onboarding de software. Abre un libro, pega los registros de tu proyecto y llega a cada reunión con clientes, propietarios o directivos con dominio total de tus números.
-
----
-
-## Vista Previa de la Hoja de Cálculo
-
-¿Quieres inspeccionar el diseño, el dashboard y la estructura de pestañas antes de comprar? Previsualiza el libro directamente en Google Sheets:
-
-**[Ver la Vista Previa en Vivo de la Hoja de Cálculo en Google Sheets](https://docs.google.com/spreadsheets/d/1TyXGVYvJSKLi2AHYJjCC-MMfILjwhHcE/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
-
-> **Nota sobre compatibilidad:** la vista previa de Google Sheets puede mostrar advertencias ocasionales de `#NAME?` o cambios de formato debido a diferencias de fórmulas entre Google Sheets y Microsoft Excel. Son artefactos exclusivos de la vista previa y no ocurren en el archivo `.xlsx` descargado al abrirlo en Microsoft Excel.
+### 4. El punto ciego del "beneficio de papel" (desajuste de tesorería)
+- **Lo que suele ocurrir:** Tu proyecto muestra un margen de beneficio saludable del 15% en conjunto, así que autorizas nuevos materiales o trabajos de subcontratación opcionales sin comprobar las fechas exactas de pago.
+- **Por qué duele:** Los subcontratistas y proveedores suelen exigir pago en 15–30 días, mientras que los pagos de avance del promotor pueden tardar 45–60 días en liquidarse. Incluso un trabajo rentable se paraliza en obra si los pagos salientes se disparan dos semanas antes de que llegue el cheque del cliente.
+- **La regla del sector integrada:** Los cobros esperados del cliente y los pagos programados a subcontratistas convergen en una **previsión rodante de flujo de caja** (`Opening Cash + Expected Receipts − Scheduled Payables = Projected Closing Cash`) que muestra tu verdadera pista de liquidez con semanas de antelación.
 
 ---
 
-## Puntos de Dolor Resueltos: Lo Que Esta Hoja de Cálculo de Construcción Controla Automáticamente
+## Mira la lógica en acción: caso práctico de decisión comercial
 
-En lugar de dispersar los números del proyecto entre exportaciones contables desconectadas y frágiles archivos temporales, este libro ata juntos cada punto crítico de control comercial:
+Imagina que gestionas una **renovación comercial de 14 meses** y ahora estás al inicio del **mes 7**. Un subcontratista te pide hoy que apruebes un paquete de trabajo opcional. ¿Lo apruebas ahora o esperas?
 
-- **Punto de dolor: los Change Orders distorsionan silenciosamente tu línea base contractual.**
-  - **Solución — Control del Valor del Contrato y de las Variation Orders (VO):** Da seguimiento a la suma contractual original, los Change Orders pendientes vs. aprobados y el valor revisado actual del contrato en una sola vista auditable—para que los porcentajes de avance y los márgenes siempre se midan contra la realidad.
-- **Punto de dolor: descubrir sobrecostos *después* de que las órdenes de compra ya están firmadas.**
-  - **Solución — Costeo por Cost Code y Análisis de Variaciones Presupuestarias:** Compara los presupuestos asignados contra los costos comprometidos y reales por Cost Codes estandarizados (compatibles con CSI MasterFormat), detectando sobrecostos mientras aún tienes margen para actuar.
-- **Punto de dolor: solicitudes de pago por avance desordenadas, Retainage mal calculado y pagos del cliente retrasados.**
-  - **Solución — Gestión de Facturación por Avance (SOV) y Retainage:** Calcula automáticamente la obra completada, las solicitudes anteriores, los montos certificados actuales, el Retainage acumulado (holdback) y las cuentas por cobrar cobrables—recortando horas de estrés de facturación a fin de mes.
-- **Punto de dolor: proyectos "rentables sobre el papel" que de repente se quedan sin caja.**
-  - **Solución — Pronóstico Continuo de Flujo de Caja de Construcción:** Cruza los cobros esperados del cliente contra los pagos programados a subcontratistas para ver tu runway real de liquidez con semanas de anticipación—previniendo crisis de caja antes de que paren el avance de la obra.
+Sin una hoja integrada de control del proyecto, miras tu saldo bancario ($760K) y tu presupuesto (bien por debajo del contrato de $5.06M) y piensas: *"Parece todo bien—adelante."*
 
----
+Ahora mira lo que ocurre cuando el libro conecta las 4 reglas comerciales en una sola pantalla:
 
-## Flujo de Inicio Rápido: Configura Tu Centro de Comando de Proyecto en 4 Pasos Simples
+| Indicador de salud del proyecto | Instantánea actual | Lo que ve un principiante | Lo que revela el libro |
+|---|---:|---|---|
+| **Contrato original + VOs aprobados** | **$5,060,000** | Base $4.80M + $260K en VOs aprobados | La verdadera base contractual revisada queda fijada. |
+| **Coste comprometido vs. real** | **$3.92M / $3.61M** | Aún $1.14M por debajo del valor del contrato | La utilización del presupuesto es sana—no hay sobrecoste inmediato. |
+| **Facturación por avance certificada (SOV)** | **$3,480,000** | ~69% del contrato revisado facturado | Solo quedan $1.58M del valor del contrato sin facturar. |
+| **Retención retenida (10%)** | **$348,000** | Suele olvidarse en estimaciones groseras | **$348K están ganados sobre el papel, pero bloqueados hasta la liquidación del proyecto.** |
+| **Efectivo realmente recibido del cliente** | **$2,940,000** | — | $192K de créditos cobrables siguen sin ser pagados por el cliente. |
+| **Cuentas por pagar a subcontratistas (próximos 30 días)** | **$590,000** | Vencen pronto | Consumirán el 78% de tus **$760K** disponibles si el pago del cliente se retrasa. |
 
-No necesitas escribir fórmulas complejas ni arrastrar celdas cada semana. Cada tabla, búsqueda y gráfico ejecutivo viene precableado para actualizarse automáticamente:
+**La decisión comercial inteligente (en 60 segundos):**
+Aunque el trabajo es rentable y está dentro del presupuesto, **la retención + los créditos pendientes del cliente + $590K en pagos próximos** dejan un colchón de liquidez a corto plazo ajustado. En lugar de aprobar trabajo extra a ciegas y provocar una crisis de tesorería el mes siguiente, **mantienes el trabajo esencial de la obra en marcha y pospones los compromisos opcionales hasta que se liquide el siguiente pago de avance del cliente**.
 
-### Paso 1: Fija Tu Única Fuente de Verdad (`Project Setup`)
-Ingresa una sola vez el valor original del contrato, el % de Retainage predeterminado, las tasas de impuestos y las fechas clave del proyecto. Cada pestaña posterior de facturación, retenciones y variaciones se actualiza automáticamente desde estos parámetros.
-
-### Paso 2: Pega Tus Cost Codes, Vendors y Línea Base SOV (`Master Data`)
-Carga tus Cost Codes CSI, tu lista de subcontratistas y el Schedule of Values desde tu estimación de licitación o una exportación de ERP. Las tablas estructuradas de Excel se expanden automáticamente sin romper una sola fórmula.
-
-### Paso 3: Registra Costos Semanales, Change Orders y Facturación por Avance (`Operational Inputs`)
-Registra facturas de subcontratistas, variaciones aprobadas, solicitudes de pago por avance y cobros del cliente en tablas de entrada limpias y dedicadas—completamente separadas de las pestañas de reportes para que nunca sobrescribas un cálculo por accidente.
-
-### Paso 4: Lee Tus Números y Toma Decisiones con Confianza (`Executive Dashboard`)
-Cambia al **Executive Dashboard** para ver de un vistazo el valor revisado del contrato, la variación presupuestaria, el Retainage retenido, las cuentas por cobrar vencidas y la caja proyectada al cierre. **[Prueba el dashboard interactivo en tu navegador ahora](https://hyvoid.github.io/construction-project-management-excel/)**.
-
-### Extra — Construye Con el Tiempo Tu Propia Biblioteca de Costos Históricos
-Al cierre del proyecto, guarda una copia de archivo limpia. Tus mapeos estandarizados de Cost Codes, el historial de pagos a proveedores y las curvas base de flujo de caja convierten cada obra terminada en una **base de datos de benchmarking** reutilizable para cotizar y controlar tu siguiente trabajo.
+*Esa única decisión—tomada con calma antes de firmar un pedido—puede ahorrar a un pequeño contratista decenas de miles de dólares en líneas de crédito de emergencia o retrasos de obra.*
 
 ---
 
-## Demo Gratuita en el Navegador vs. Libro Excel Local Completo
+## Diseñado para control práctico—no para el exceso de software corporativo
 
-| Característica | Demo Web Gratuita en Línea | **Libro Excel Local Completo (Compra Única)** |
-|---|---|---|
-| **Ideal Para** | Vista previa instantánea de 2 minutos del dashboard y del flujo de trabajo | Gestionar proyectos de construcción reales y activos de inicio a cierre |
-| **Sistema de Control Multi-Pestaña Completo** | Solo vista de demo interactiva | Libro Excel estructurado completo (Setup, Master Data, Budget, VOs, SOV Billing, Retainage, AP/AR y Flujo de Caja) |
-| **Guardar y Reutilizar en Proyectos Ilimitados** | Se reinicia en el navegador | **Guarda localmente y reutiliza para siempre** en obras ilimitadas—cero límites de puestos |
-| **Privacidad y Seguridad de Datos** | Sesión de navegador | **Archivo `.xlsx` 100% sin conexión**—valores de contrato, márgenes y tarifas de proveedores nunca salen de tu dispositivo |
-| **Modelo de Costo** | Vista previa gratuita | **Pago único pequeño** vs. suscripciones de ERP de construcción de $3,000–$10,000+/año |
-| **Compra Sin Riesgo** | — | Respaldada por una **garantía de devolución del dinero de 30 días sin preguntas** |
+La mayoría de las plataformas comerciales de construcción (Procore, Buildertrend, CMiC) están pensadas para grandes departamentos de TI corporativos. Obligan a los pequeños contratistas a pagar **$3,000–$10,000+/año** y a configurar interminables menús de permisos solo para responder una pregunta urgente:
 
-> **¿Listo para reemplazar el caos de hojas de cálculo con un centro de comando de proyecto confiable?**
-> 👉 [**Obtén el Libro Excel Completo de Gestión de Proyectos de Construcción y Flujo de Caja (Compra Única · Garantía de 30 Días)**](https://www.theseusworkshop.com/l/ftbvja?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=construction-project-management)
+> **"¿Está este proyecto concreto dentro del presupuesto, correctamente facturado y con flujo de caja positivo ahora mismo?"**
 
----
-
-## Para Quién Está Diseñado Este Libro de Control de Proyectos de Construcción
-
-Diseñado específicamente para profesionales de la construcción hands-on que quieren **visibilidad financiera de gran empresa sin la fricción del software empresarial**:
-
-- **Contratistas Generales y Constructores de Viviendas a Medida:** Detén las fugas de presupuesto y protege el capital de trabajo en obras residenciales, remodelaciones y construcciones comerciales con una confiable *plantilla Excel de job costing y flujo de caja para contratistas*.
-- **Gerentes de Proyecto de Construcción (PM) y Líderes de Obra:** Mantén presupuestos, Schedule of Values, Change Orders y pagos a subcontratistas sincronizados en un solo lugar—para llegar preparado a cada revisión con clientes y directivos.
-- **Quantity Surveyors (QS) y Gerentes Comerciales:** Certifica solicitudes de subcontratistas, da seguimiento con precisión a los saldos de Retainage y ve el impacto comercial inmediato cuando se aprueban los Change Orders.
-- **Representantes del Propietario y PM del Cliente:** Mantén una *hoja de auditoría de control de proyecto* independiente para verificar cruzadamente las solicitudes de pago del contratista general, los totales de VOs y las retenciones antes de liberar pagos.
-- **Oficios Especializados y Subcontratistas:** Da seguimiento a tus facturaciones por avance, el Retainage que te deben y las cuentas por cobrar entrantes dentro de grandes contratos principales sin perder de vista las facturas vencidas.
-
----
-
-## Superando los Riesgos Financieros Comunes de la Construcción
-
-| Riesgo Financiero Común de Construcción | Hojas de Cálculo Fragmentadas (El Problema) | **Este Libro de Control de Proyecto Único (La Solución)** |
-|---|---|---|
-| **Detección tardía de sobrecostos presupuestarios** | Los reportes de costos y las cuentas por pagar viven en silos; los sobrecostos aparecen solo *después* de emitir las órdenes de compra. | Las asignaciones presupuestarias, los costos comprometidos y los saldos restantes en una sola vista en vivo *antes* de firmar nuevos trabajos. |
-| **Disputas de facturación por avance (SOV/AIA) y Retainage** | Los valores de contrato, las líneas SOV y las retenciones viven en pestañas separadas, causando errores de facturación y retrasos de pago. | El contrato base, los VOs aprobados, la facturación certificada y el Retainage quedan matemáticamente atados entre sí. |
-| **Crisis repentinas de liquidez y caja** | Las cuentas por cobrar del cliente y los calendarios de pago a subcontratistas están desconectados, ocultando brechas de caja. | Los cobros esperados y los pagos programados se fusionan en un pronóstico continuo de flujo de caja con visibilidad clara del runway. |
-| **Deriva de Change Orders (VO)** | Las variaciones aprobadas no se concilian contra la línea base, distorsionando el % de avance y el presupuesto restante. | El contrato original, los VOs aprobados y los presupuestos revisados permanecen estrictamente vinculados en todo momento. |
-| **Horas perdidas reconstruyendo reportes mensuales** | Los PM pierden noches exportando datos y arreglando fórmulas rotas antes de las reuniones ejecutivas. | Agrega nuevas transacciones a las tablas de entrada estructuradas; cada tarjeta KPI y gráfico de caja se actualiza automáticamente. |
-
----
-
-## Por Qué Construí Esto: Recuperar la Claridad Cuando Usas Muchos Sombreros
-
-Si trabajas en una empresa de construcción pequeña o mediana, sabes que "gerente de proyecto" rara vez significa gestionar una única y ordenada lista de tareas.
-
-Durante las temporadas altas, usas muchos sombreros a la vez—equilibrando operaciones activas de obra, atendiendo llamadas de subcontratistas, respondiendo RFI urgentes y ayudando a preparar las próximas licitaciones. El entorno te exige todo lo que tienes.
-
-Construí este kit de herramientas porque viví el punto exacto de quiebre de esa "temporada de agotamiento". Cuando estás estirado al límite, se vuelve físicamente imposible mantener en tu cabeza el estado financiero de una obra activa. El estrés diario no proviene del trabajo duro en sí; proviene de la **falta de visibilidad**. Cuando un cliente o un directivo pregunta por una variación presupuestaria, un saldo de Retainage o un Change Order pendiente, no deberías tener que pasar horas excavando entre exportaciones dispersas y hojas rotas—temiendo que algún detalle financiero enorme se te haya escapado por las rendijas.
-
-No pude reducir el volumen brutal de trabajo en obra, así que eliminé la sobrecarga cognitiva.
-
-Este libro está diseñado para ser tu única fuente de verdad cuando no tienes ni un minuto libre. Abre el dashboard, mira la salud financiera exacta, el avance de facturación y el runway de caja de tu obra en 60 segundos, y toma tu siguiente decisión comercial con calma y confianza.
-
----
-
-## Sobre Theseus Workshop — Kits de Decisión en Excel Plug-and-Play Sin Conexión
-
-**Theseus Workshop** crea kits de decisión en Excel asequibles y almacenados localmente para contratistas hands-on, gerentes de proyecto, profesionales QS y operadores de negocio que quieren **claridad analítica de nivel ejecutivo sin hinchazón de software empresarial ni suscripciones SaaS recurrentes**.
-
-- 📥 [**Obtén Este Libro Completo de Gestión de Proyectos de Construcción y Flujo de Caja**](https://www.theseusworkshop.com/l/ftbvja?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=construction-project-management)
-- 🎁 [**Empieza Gratis: Plantilla Excel Mensual de CVR & Accruals de Construcción ($0+ PWYW)**](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=paid_pm_readme_crosslink)
-- 🧰 [**Explora la Biblioteca Completa de Kits de Theseus Workshop (theseusworkshop.com)**](https://theseusworkshop.com/)
-
----
-
-## Detalles Técnicos
-
-<details>
-<summary><strong>Para revisores técnicos, practicantes de Excel y colaboradores (Arquitectura, 3 Trampas de Decisión, Escenario de Ejemplo, Referencia de Fórmulas y Reglas de Validación)</strong></summary>
-
-### Arquitectura del Libro
-
-El libro sigue una arquitectura estructurada de **Entrada → Validación → Cálculo → Reportes** para que la información del proyecto se registre una sola vez y se reutilice en todos los cálculos posteriores.
-
-| Capa                  | Hojas de Trabajo Principales                                                                                           | Propósito                                                                                                                                |
-| --------------------- | ---------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Project Configuration | Project Setup, Parameters                                                                                              | Definir la información del contrato, la configuración de impuestos, el porcentaje de Retainage, las fechas del proyecto, los supuestos de reporte y los datos de referencia. |
-| Master Data           | Cost Codes, Vendors, Clients, Resource Lists                                                                           | Tablas de búsqueda centralizadas compartidas por todas las hojas operativas.                                                             |
-| Operational Inputs    | Budget, Change Orders, Progress Billing, Contractor Payments, Receivables, Cash Transactions                           | Registrar las actividades diarias del proyecto sin duplicar información de referencia.                                                   |
-| Calculation Engine    | Hojas de cálculo intermedias y Excel Tables estructuradas                                                              | Consolidar los datos financieros y calcular valores revisados del contrato, saldos de facturación, Retainage, estado de pagos y proyecciones de flujo de caja. |
-| Executive Reporting   | Dashboard, KPI Summary, Cash Flow Reports, Invoice Outputs                                                             | Presentar el estado financiero a nivel de proyecto para la toma de decisiones operativas y el reporte a stakeholders.                     |
-
-#### Information Flow
+Este libro elimina el exceso corporativo y se centra al 100% en **el control de un único proyecto**:
 
 ```text
-Project Setup
-        │
-        ▼
-Master Data
-        │
-        ▼
-Budget & Cost Codes
-        │
-        ├──────────────┐
-        ▼              ▼
-Progress Billing   Change Orders
-        │              │
-        └──────┬───────┘
-               ▼
-Contract Value Update
-               │
-               ▼
-Receivables & Contractor Payments
-               │
-               ▼
-Cash Flow Forecast
-               │
-               ▼
-Executive Dashboard
+  [1. Project Setup] ──▶ [2. Master Data] ──▶ [3. Weekly Logs] ──▶ [4. Executive Dashboard]
+  Contract, Tax &        Your Trades / Cost   Budget, VOs, SOV     Live Margin, Retainage,
+  Retainage Rules        Codes & Vendors      Billing & Payables   Overdue AR & Cash Runway
 ```
 
-Cada reporte posterior depende de tablas de entrada estandarizadas en lugar de cálculos duplicados. Esto minimiza el trabajo de conciliación y mantiene la información del proyecto consistente entre los reportes financieros.
+- **Pequeño gasto, estándares de grandes empresas:** Obtén exactamente la disciplina de control comercial que usan los aparejadores (QS) de nivel 1 y los directores de proyecto—por un pequeño pago único.
+- **100% sin conexión y privado:** Los valores de tus contratos, tarifas de proveedores y márgenes de beneficio viven en un archivo `.xlsx` estándar en tu propio ordenador—nunca encerrados tras una suscripción SaaS cancelada.
+- **Herramienta insignia mantenida continuamente:** Actualizada y corregida activamente con base en comentarios reales de contratistas, para que siga siendo fiable en todos tus proyectos.
 
 ---
 
-### Tres Trampas de Decisión Que Atrapan Hasta a los Gerentes de Proyecto con Experiencia
+## Flujo de trabajo listo para usar: configura tu centro de mando en 4 sencillos pasos
 
-#### Trampa 1 — Tratar el Valor del Contrato Original como la Línea Base Financiera Actual
+**No necesitas escribir fórmulas de Excel, crear tablas dinámicas ni arrastrar celdas hacia abajo cada semana.** Las pestañas de entrada están claramente separadas de las de cálculo y de los paneles—para que trabajes rápido sin miedo a romper nada.
 
-Muchas revisiones de proyecto comienzan con el monto del contrato firmado. La decisión parece razonable porque representa el acuerdo comercial original del proyecto. Sin embargo, los proyectos de construcción rara vez terminan dentro de su alcance original—los Change Orders aprobados aumentan o disminuyen el valor del contrato durante toda la ejecución.
+### Paso 1: fija las reglas de tu contrato (`Project Setup`)
+Introduce una sola vez el importe del contrato original, el porcentaje de retención, los tipos impositivos y las fechas del proyecto. Todas las hojas de facturación posteriores, el registro de retenciones y la previsión se actualizan automáticamente.
 
-Usar el contrato original como línea base de reporte hace que los porcentajes de avance, el valor restante del contrato, los ingresos proyectados y la rentabilidad se vuelvan cada vez más imprecisos.
+### Paso 2: añade tus oficios y tu línea base (`Master Data`)
+Pega tu lista de proveedores, las líneas del Schedule of Values (SOV) y tus códigos de oficio/coste. Funciona sin problemas con los códigos estándar **CSI MasterFormat**—o *simplemente* con tus propias categorías de oficios en inglés sencillo (p. ej., Concrete, Framing, MEP, Finishes). Las tablas de Excel se amplían automáticamente a medida que añades filas.
 
-| Enfoque Incorrecto                                            | Enfoque Correcto                                                                           |
-| ------------------------------------------------------------ | ------------------------------------------------------------------------------------------ |
-| Comparar el gasto real contra el valor del contrato original. | Comparar el gasto real contra el valor revisado del contrato después de los Change Orders aprobados. |
+### Paso 3: registra la actividad semanal en minutos (`Operational Inputs`)
+Anota las facturas de subcontratistas, las órdenes de cambio aprobadas, las certificaciones de avance y los pagos de clientes en tablas de entrada limpias y guiadas, con validación integrada mediante listas desplegables para evitar errores de tecleo.
 
-**Resultado de la Decisión:** En lugar de creer que el proyecto se acerca a su límite financiero, los gerentes evalúan el desempeño contra la posición contractual actual, lo que produce decisiones comerciales más confiables.
+### Paso 4: entra en cada reunión con total claridad (`Executive Dashboard`)
+Cambia al **panel ejecutivo** para ver el valor contractual revisado, la desviación presupuestaria, la retención retenida, las facturas de clientes vencidas y el efectivo de cierre previsto en una sola pantalla lista para presentar.
 
-<details>
-<summary>Lógica de Fórmula</summary>
-
-Los cálculos típicos incluyen:
-
-- Current Contract Value = Original Contract + Approved Variations
-- Remaining Contract Value = Current Contract − Certified Progress Billing
-- Budget Variance = Revised Budget − Actual Cost
-
-</details>
+> **Extra—crea tu propia biblioteca histórica de costes:** Al cerrar el proyecto, guarda una copia de archivo. En solo 2–3 obras, tus costes de oficios estandarizados, registros de pagos a proveedores y curvas de flujo de caja se convierten en una **base de datos de referencia** personal que te ayuda a fijar el precio de futuras ofertas más rápido y con mayor precisión.
 
 ---
 
-#### Trampa 2 — Revisar la Facturación por Avance Sin Considerar el Retainage
+## Inspecciona el libro antes de comprar
 
-Los certificados de avance a menudo parecen representar ingresos cobrables. En la práctica, el Retainage (holdback) significa que una parte de cada pago certificado permanece indisponible hasta que se cumplen los hitos contractuales. Ignorar el Retainage sobreestima las entradas de caja esperadas y puede llevar a compromisos financieros innecesarios.
+¿Quieres ver la disposición exacta y las fórmulas en acción antes de gastar un dólar?
 
-| Enfoque Incorrecto                                     | Enfoque Correcto                                                                       |
-| ------------------------------------------------------ | -------------------------------------------------------------------------------------- |
-| Pronosticar los cobros de caja usando los valores facturados certificados. | Separar los ingresos certificados de los montos retenidos y pronosticar solo la caja cobrable. |
+1. **Recorre el panel interactivo en directo:** [**Lanza la demo web gratuita en tu navegador**](https://hyvoid.github.io/construction-project-management-excel/)
+2. **Explora las pestañas y la disposición:** [**Abre la vista previa en vivo de Google Sheets**](https://docs.google.com/spreadsheets/d/1TyXGVYvJSKLi2AHYJjCC-MMfILjwhHcE/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)
 
-**Resultado de la Decisión:** La planificación de caja refleja el momento esperado de los pagos, no solo el ingreso contable.
-
-<details>
-<summary>Lógica de Fórmula</summary>
-
-Los cálculos típicos incluyen:
-
-- Retainage = Certified Amount × Holdback %
-- Expected Receipt = Certified Amount − Retainage − Previous Collections
-- Outstanding Receivable = Total Certified − Cash Received
-
-</details>
+> **Nota de compatibilidad:** El enlace de vista previa de Google Sheets se ofrece estrictamente para inspeccionar la disposición y la estructura. Como Google Sheets gestiona de forma distinta algunas funciones modernas de Excel, la vista previa en línea puede mostrar ocasionalmente `#NAME?` o peculiaridades de formato. El libro `.xlsx` descargado funciona limpiamente y sin errores en **Microsoft Excel**.
 
 ---
 
-#### Trampa 3 — Evaluar el Flujo de Caja Después de Que los Costos Ya Están Comprometidos
+## Quién obtiene el mayor beneficio de este libro
 
-Muchos equipos de proyecto revisan la caja solo después de que llegan las facturas de proveedores. Para entonces, las decisiones de compra ya se tomaron. Un control de proyecto efectivo evalúa los compromisos futuros antes de aprobar contratos adicionales u órdenes de compra.
+Diseñado para operadores de construcción prácticos que quieren **control de nivel ejecutivo sin cargas corporativas**:
 
-| Enfoque Incorrecto                            | Enfoque Correcto                                                                                          |
-| --------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
-| Revisar el saldo bancario después de ocurrido el gasto. | Pronosticar las entradas futuras, los pagos programados y el saldo de caja proyectado antes de aprobar nuevos compromisos. |
-
-**Resultado de la Decisión:** Las decisiones financieras se vuelven proactivas en lugar de reactivas, reduciendo la probabilidad de presiones de liquidez evitables.
-
-<details>
-<summary>Lógica de Fórmula</summary>
-
-Los cálculos típicos incluyen:
-
-- Opening Cash
-- `+` Expected Client Receipts
-- `−` Scheduled Contractor Payments
-- `−` Forecast Project Costs
-- `=` Projected Closing Cash
-
-</details>
+- **Contratistas generales pequeños y medianos / constructores a medida:** Protege tu capital circulante, detecta pronto los sobrecostes por oficio y deja de adivinar si tienes efectivo suficiente para el próximo pago a subcontratistas.
+- **Jefes de proyecto (PM) primerizos o en crecimiento:** Sigue una estructura comercial probada desde el primer momento—entra en las revisiones con el promotor, el banco o la dirección con aspecto firme, organizado y con pleno control de tus cifras.
+- **Aparejadores (QS) y responsables comerciales:** Certifica las reclamaciones más rápido, mantén los saldos de retención ajustados al céntimo y muestra el impacto financiero inmediato cada vez que se aprueba una modificación.
+- **Representantes del promotor y jefes de proyecto del cliente:** Mantén una hoja de auditoría independiente para verificar las certificaciones de avance SOV del contratista, los totales de VOs y las retenciones antes de liberar fondos.
+- **Subcontratistas especializados:** Haz seguimiento de la facturación por avance, la retención retenida y los créditos vencidos en grandes contratos principales, para que no se escape ningún dinero ganado.
 
 ---
 
-### Escenario de Ejemplo
+## Demo web gratuita frente a libro de Excel completo sin conexión
 
-Un contratista general está ejecutando un **proyecto de remodelación comercial de 4.8 millones de USD** con un cronograma de 14 meses. Al inicio del Mes 7, el gerente de proyecto debe decidir si se puede autorizar trabajo de subcontratación adicional sin crear presión financiera innecesaria.
+| Característica | Demo web gratuita en el navegador | **Libro de Excel completo sin conexión (compra única)** |
+|---|---|---|
+| **Ideal para** | Prueba interactiva de 2 minutos del panel y la lógica comercial | Gestión de obras reales activas, desde la adjudicación del contrato hasta la liquidación |
+| **Sistema de control completo con varias pestañas** | Solo demo interactiva de KPI y panel | Libro `.xlsx` completo y desbloqueado (Setup, Master Data, Budget, VOs, SOV Billing, Retainage, AP/AR & Cash Flow) |
+| **Guardar y reutilizar para siempre** | Se reinicia en el navegador | **Guárdalo localmente y reutilízalo en proyectos ilimitados**—cero límites de puestos o renovaciones |
+| **Privacidad y propiedad de los datos** | Sesión del navegador | **Archivo local sin conexión al 100%**—ofertas sensibles, márgenes y precios de proveedores permanecen en tu dispositivo |
+| **Modelo de precios** | Vista previa gratuita | **Pequeño pago único** (frente a $3,000–$10,000+/año de cuotas de ERP de construcción) |
+| **Garantía sin riesgo** | — | Respaldado por una **garantía de devolución de dinero de 30 días sin preguntas** |
 
-La información más reciente del proyecto muestra:
-
-| Concepto del Proyecto                        |      Valor |
-| -------------------------------------------- | ---------: |
-| Contrato Original                            | $4,800,000 |
-| Change Orders Aprobados                      |   $260,000 |
-| Valor Actual del Contrato                    | $5,060,000 |
-| Presupuesto Comprometido                     | $3,920,000 |
-| Costo Real Incurrido                         | $3,610,000 |
-| Facturación por Avance Certificada           | $3,480,000 |
-| Retainage (10%)                              |   $348,000 |
-| Caja Recibida del Cliente                    | $2,940,000 |
-| Pagos Programados a Contratistas (Próximos 30 Días) |   $590,000 |
-| Caja Actual Disponible para el Proyecto      |   $760,000 |
-
-En lugar de revisar cada reporte de forma independiente, el libro combina los ajustes del contrato, el desempeño del presupuesto, la facturación certificada, las cuentas por cobrar, el Retainage, los pagos a contratistas y el movimiento proyectado de caja en un único espacio de decisión.
-
-El análisis destaca varios hallazgos importantes:
-
-- Aunque el proyecto permanece dentro del valor revisado del contrato, aproximadamente el **71% del contrato actualizado ya ha sido certificado**, lo que indica que el valor restante del contrato debe monitorearse con cuidado.
-- El Retainage representa una porción significativa de los ingresos certificados que aún no se puede cobrar, lo que significa que el ingreso contable excede la caja inmediatamente disponible.
-- Los pagos programados a subcontratistas del próximo mes reducirán temporalmente la liquidez disponible a menos que el siguiente pago certificado se cobre según el calendario.
-- La utilización del presupuesto se mantiene saludable, pero aprobar trabajo discrecional adicional antes de que lleguen los cobros esperados aumentaría innecesariamente la exposición de caja a corto plazo.
-
-En lugar de reaccionar cuando las facturas ya vencen, el gerente de proyecto puede posponer varios compromisos no críticos hasta recibir el siguiente pago del cliente. Por lo tanto, la recomendación es **continuar las actividades de construcción planificadas mientras se retrasan los gastos opcionales hasta que el flujo de caja proyectado regrese a un búfer operativo positivo**.
+> **¿Listo para sustituir el estrés de las hojas de cálculo por un único centro de mando del proyecto?**
+> 👉 [**Consigue el libro de Excel completo de gestión de proyectos de construcción y flujo de caja (compra única · garantía de 30 días)**](https://www.theseusworkshop.com/l/ftbvja?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=construction-project-management)
 
 ---
 
-### Referencia de Fórmulas
+## Por qué lo construí: recuperar el control con calma cuando llevas varias responsabilidades
+
+Si trabajas en una empresa de construcción pequeña o mediana, "jefe de proyecto" rara vez significa gestionar una sola lista de comprobación ordenada.
+
+En las temporadas punta llevas cinco responsabilidades a la vez: coordinar las cuadrillas en obra, atender llamadas de subcontratistas, responder RFIs urgentes y calcular ofertas por la noche.
+
+Construí este libro justo después de alcanzar exactamente el punto de ruptura de esa temporada de agotamiento. Cuando estás tan al límite, resulta imposible mantener en la cabeza todo el panorama financiero de un proyecto. El mayor estrés diario no viene del trabajo duro en obra—viene de **avanzar a ciegas**. Cuando un cliente, socio o director pregunta por una desviación presupuestaria, un saldo de retención o una orden de cambio pendiente, no deberías tener que quemar tu tarde rebuscando en exportaciones dispersas y hojas frágiles, con la esperanza de que no se haya filtrado un error costoso.
+
+No pude reducir la carga de trabajo en obra, así que eliminé las conjeturas financieras. Abre un panel, lee tu presupuesto, facturación y posición de tesorería reales en 60 segundos y toma tu siguiente decisión comercial con confianza serena.
+
+---
+
+## Cómo encaja este libro en tu flujo de trabajo completo de construcción
+
+**Theseus Workshop** desarrolla una selección centrada de kits de decisión Excel ligeros y listos para usar que cubren cada etapa comercial de un negocio de construcción—así solo pagas por la herramienta de decisión exacta que necesitas, cuando la necesitas.
+
+### ¿Nuevo en Theseus Workshop? Prueba primero la calidad de nuestros Excel gratuitos
+¿Quieres probar nuestros libros de Excel sin conexión en tu propio ordenador antes de comprar? Consigue nuestra [**plantilla Excel mensual gratuita de liquidación de valor y coste (CVR) y devengos ($0+ Paga lo que quieras)**](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=paid_pm_readme_crosslink). Así se complementan ambas herramientas:
+
+| Necesidad de decisión | Plantilla mensual gratuita de CVR y devengos (*diagnóstico de fin de mes*) | **Este libro: gestión de proyecto único y flujo de caja** (*sistema de ejecución activo*) |
+|---|---|---|
+| **Función principal** | Auditar el beneficio real de fin de mes, los devengos de obra no facturados y la desviación de margen | Dirigir el control presupuestario semanal, VOs, facturación por avance SOV, retención y flujo de caja |
+| **Contrato y VOs** | Pondera por riesgo las reclamaciones de modificación pendientes al cierre del mes | Registra el contrato original, VOs aprobados, valor revisado y saldo restante |
+| **Facturación y tesorería** | Se centra en valor certificado frente a la salud del devengo de coste | Automatiza reclamaciones SOV, retenciones, créditos y pista de tesorería rodante |
+| **Cuándo usarla mejor** | Al cerrar el mes y comprobar el beneficio real antes de las revisiones de la dirección | Gestión semanal de las finanzas activas de la obra, desde la adjudicación hasta la liquidación |
+
+### Explora la biblioteca completa de Theseus Workshop
+Consulta todos los libros de decisión Excel listos para usar en **[theseusworkshop.com](https://theseusworkshop.com/)**:
+
+**Control activo de proyectos y comercial**
+- 🎁 **[Plantilla Excel mensual de liquidación de valor y coste (CVR) y devengos para construcción (gratis · $0+ PWYW)](https://github.com/HyVoid/construction-cvr-accruals-excel-template)** — Concilia el valor certificado, los devengos de obra no facturados, el riesgo de modificaciones y las previsiones de beneficio EAC a fin de mes.
+- **[AIA Construction Cost Tracker Excel](https://github.com/HyVoid/aia-construction-cost-tracker-excel)** — Compara las estimaciones de construcción con los costes reales durante toda la ejecución usando formatos estándar AIA.
+
+**Preconstrucción, mediciones y estimación de ofertas**
+- **[Construction Estimating Workbook](https://github.com/HyVoid/construction-estimating)** — Estandariza la estimación de ofertas y convierte las ofertas terminadas en bibliotecas de costes reutilizables.
+- **[Residential BOQ & Budget Template](https://github.com/HyVoid/residential-boq-template)** — Estima edificaciones residenciales a partir de mediciones BOQ y precios, mientras controlas los presupuestos frente al gasto real.
+- **[Foundation Quantity Takeoff, BBS & BOQ Cost Toolkit](https://github.com/HyVoid/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit)** — Calcula volúmenes de hormigón de cimentación, encofrados, movimientos de tierra, tablas de doblado de armados (BBS) y valores de oferta BOQ a partir de las dimensiones estructurales.
+- **[Tunnel Cost Estimator & BOQ Excel](https://github.com/HyVoid/tunnel-cost-estimator-boq-excel)** — Estima la excavación de túneles por perforación y voladura, sostenimiento, equipo y mano de obra en un BOQ completo.
+
+**Herramientas de decisión de ingeniería e industriales**
+- **[Industrial Energy TCO Calculator](https://github.com/HyVoid/industrial-energy-tco-calculator)** — Compara fuentes de energía industrial con una base real de TCO de energía útil a lo largo del ciclo de vida.
+- **[DIN 743 Shaft Calculations](https://github.com/HyVoid/DIN-743-Shaft-Calculations)** — Aplica las normas DIN 743 de cálculo de resistencia de ejes a decisiones de diseño de ingeniería.
+
+---
+
+## Detalles técnicos y barreras de protección de datos
 
 <details>
-<summary><strong>Project Setup & Contract Management</strong></summary>
+<summary><strong>Haz clic para expandir: arquitectura del libro, referencia de fórmulas y reglas de validación integradas (para revisores técnicos y profesionales de Excel)</strong></summary>
 
-| Formula / Logic       | Propósito                                                                        |
-| --------------------- | -------------------------------------------------------------------------------- |
-| Structured References | Mantener tablas dinámicas del proyecto sin actualizaciones manuales de rangos.    |
-| XLOOKUP               | Recuperar información de clientes, proveedores, Cost Codes y contratos entre hojas de trabajo. |
-| IF / IFERROR          | Manejar registros de proyecto incompletos y prevenir errores de reporte.          |
-| SUMIFS                | Agregar valores por categoría de proyecto, período de facturación, proveedor o Cost Code. |
-| Dynamic Named Ranges  | Soportar reportes escalables a medida que crecen los datos del proyecto.          |
+### Arquitectura del libro
 
-</details>
+El libro sigue una separación estricta entre **Entrada → Validación → Cálculo → Informes**, de modo que cada dato del proyecto se introduce una sola vez y fluye limpiamente hacia adelante sin copiar y pegar manualmente.
 
-<details>
-<summary><strong>Presupuesto y Control de Costos</strong></summary>
+| Capa | Hojas de cálculo principales | Propósito |
+| --------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| Configuración del proyecto | Project Setup, Parameters | Definir información contractual, ajustes fiscales, porcentaje de retención, fechas del proyecto, supuestos de informes y datos de referencia. |
+| Datos maestros | Cost Codes, Vendors, Clients, Resource Lists | Tablas de búsqueda centralizadas compartidas por todas las hojas operativas. |
+| Entradas operativas | Budget, Change Orders, Progress Billing, Contractor Payments, Receivables, Cash Transactions | Registrar actividades diarias del proyecto sin duplicar información de referencia. |
+| Motor de cálculo | Hojas de cálculo intermedias y tablas estructuradas de Excel | Consolidar datos financieros y calcular valores contractuales revisados, saldos de facturación, retención, estado de pagos y proyecciones de flujo de caja. |
+| Informes ejecutivos | Dashboard, KPI Summary, Cash Flow Reports, Invoice Outputs | Presentar el estado financiero a nivel de proyecto para la toma de decisiones operativas y los informes a las partes interesadas. |
 
-| Formula / Logic        | Propósito                                                 |
-| ---------------------- | ---------------------------------------------------------- |
-| Budget Variance        | Comparar el presupuesto aprobado contra los costos reales del proyecto. |
-| Remaining Budget       | Calcular el financiamiento disponible por categoría de costo. |
-| Cost Code Aggregation  | Consolidar transacciones por estructura de costos estandarizada. |
-| Percentage Complete    | Medir el avance del proyecto respecto al contrato o al presupuesto. |
-| Conditional Formatting | Resaltar sobrecostos y excepciones de presupuesto automáticamente. |
+---
 
-</details>
+### Referencia de fórmulas principales
 
 <details>
-<summary><strong>Facturación por Avance y Retainage</strong></summary>
+<summary><strong>Project Setup y gestión del contrato</strong></summary>
 
-| Formula / Logic        | Propósito                                              |
-| ---------------------- | ------------------------------------------------------- |
-| Current Contract Value | Contrato Original + Change Orders Aprobados             |
-| Current Billing        | Facturaciones Anteriores + Monto Certificado Actual     |
-| Retainage Calculation  | Monto Certificado × Porcentaje de Retainage             |
-| Outstanding Receivable | Monto Certificado − Caja Recibida                       |
-| Invoice Balance        | Monto cobrable restante después de los cobros anteriores. |
+| Fórmula / lógica | Propósito |
+| --------------------- | ------------------------------------------------------------------------------- |
+| Referencias estructuradas | Mantener tablas de proyecto dinámicas sin actualizar rangos manualmente. |
+| XLOOKUP | Recuperar información de clientes, proveedores, códigos de coste y contratos entre hojas. |
+| IF / IFERROR | Gestionar registros incompletos del proyecto y evitar errores en los informes. |
+| SUMIFS | Agregar valores por categoría de proyecto, periodo de facturación, proveedor o código de coste. |
+| Rangos con nombre dinámicos | Permitir informes escalables a medida que crecen los datos del proyecto. |
 
 </details>
 
 <details>
-<summary><strong>Flujo de Caja y Monitoreo de Pagos</strong></summary>
+<summary><strong>Presupuesto y control de costes</strong></summary>
 
-| Formula / Logic                    | Propósito                                                                |
-| ---------------------------------- | ------------------------------------------------------------------------- |
-| Opening Cash + Receipts − Payments | Movimiento mensual de caja del proyecto.                                   |
-| Rolling Cash Forecast              | Estimar la liquidez futura con base en cobros y compromisos esperados.     |
-| Accounts Payable Summary           | Dar seguimiento a los pagos programados a contratistas.                    |
-| Accounts Receivable Summary        | Monitorear el estado de pagos de los clientes.                             |
-| Cash Balance Projection            | Soportar la toma de decisiones comerciales proactivas.                     |
+| Fórmula / lógica | Propósito |
+| ---------------------- | -------------------------------------------------------- |
+| Desviación presupuestaria | Comparar el presupuesto aprobado con los costes reales del proyecto. |
+| Presupuesto restante | Calcular los fondos disponibles por categoría de coste. |
+| Agregación de códigos de coste | Consolidar transacciones según una estructura de costes normalizada. |
+| Porcentaje de avance | Medir el progreso del proyecto en relación con el contrato o el presupuesto. |
+| Formato condicional | Resaltar automáticamente sobrecostes y excepciones presupuestarias. |
 
 </details>
 
 <details>
-<summary><strong>Executive Dashboard</strong></summary>
+<summary><strong>Facturación por avance y retención</strong></summary>
 
-| Formula / Logic | Propósito                                                                                |
-| --------------- | ------------------------------------------------------------------------------------------ |
-| Pivot Tables    | Consolidar resúmenes operativos.                                                            |
-| Dynamic Charts  | Visualizar el desempeño del proyecto a lo largo del tiempo.                                 |
-| KPI Cards       | Mostrar valor del contrato, gastos, facturación, cuentas por cobrar, Retainage y caja proyectada. |
-| Data Validation | Estandarizar las entradas del proyecto y reducir errores de captura.                        |
+| Fórmula / lógica | Propósito |
+| ---------------------- | ----------------------------------------------------- |
+| Valor contractual actual | Original Contract + Approved Change Orders |
+| Facturación actual | Previous Billings + Current Certified Amount |
+| Cálculo de la retención | Certified Amount × Retainage Percentage |
+| Crédito pendiente | Certified Amount − Cash Received |
+| Saldo de factura | Importe cobrable restante después de cobros anteriores. |
+
+</details>
+
+<details>
+<summary><strong>Flujo de caja y seguimiento de pagos</strong></summary>
+
+| Fórmula / lógica | Propósito |
+| ---------------------------------- | --------------------------------------------------------------------- |
+| Opening Cash + Receipts − Payments | Movimiento mensual de tesorería del proyecto. |
+| Previsión rodante de tesorería | Estimar la liquidez futura a partir de cobros y compromisos esperados. |
+| Resumen de cuentas por pagar | Seguir los pagos programados a contratistas. |
+| Resumen de cuentas por cobrar | Vigilar el estado de los pagos de los clientes. |
+| Proyección del saldo de tesorería | Apoyar la toma de decisiones comerciales proactivas. |
+
+</details>
+
+<details>
+<summary><strong>Panel ejecutivo</strong></summary>
+
+| Fórmula / lógica | Propósito |
+| --------------- | -------------------------------------------------------------------------------------- |
+| Tablas dinámicas | Consolidar resúmenes operativos. |
+| Gráficos dinámicos | Visualizar el rendimiento del proyecto a lo largo del tiempo. |
+| Tarjetas KPI | Mostrar valor contractual, gasto, facturación, créditos, retención y tesorería proyectada. |
+| Validación de datos | Estandarizar las entradas del proyecto y reducir errores de captura. |
 
 </details>
 
 ---
 
-### Reglas de Validación
+### Barreras de validación integradas (prevención de errores para no expertos en Excel)
 
-| Campo                | Regla de Validación                                     | Comportamiento ante Errores                               |
-| -------------------- | -------------------------------------------------------- | ---------------------------------------------------------- |
-| ID del Proyecto      | Obligatorio y único.                                     | Los ID duplicados generan advertencias de validación.       |
-| Cost Code            | Debe existir en la tabla maestra de Cost Codes.          | Los códigos inválidos se rechazan en los reportes posteriores. |
-| Valor del Contrato   | Debe ser mayor que cero.                                 | Los resúmenes financieros permanecen en blanco hasta corregir. |
-| Monto del Presupuesto | No puede ser negativo.                                  | Los valores negativos se resaltan para revisión.            |
-| Estado del Change Order | Solo las variaciones aprobadas afectan el valor revisado del contrato. | Las variaciones pendientes se excluyen automáticamente. |
-| Monto de Facturación | No puede exceder el valor restante del contrato sin advertencia. | La sobrefacturación se resalta mediante formato de excepción. |
-| Porcentaje de Retainage | Debe permanecer dentro de los límites configurados del proyecto. | Los porcentajes inválidos activan alertas de validación. |
-| Fecha de Pago        | Debe ser una fecha de reporte válida del proyecto.       | Las fechas inválidas se excluyen de los cálculos de flujo de caja. |
-| Vendor               | Debe existir en la tabla Vendor Master.                  | Los errores de búsqueda se previenen mediante validación de datos. |
-| Cobro del Cliente    | No puede exceder el saldo de cuentas por cobrar pendiente. | Los cobros excedentes se marcan para conciliación.          |
+| Campo | Regla de validación | Comportamiento ante errores |
+| -------------------- | ------------------------------------------------------- | -------------------------------------------------------- |
+| ID del proyecto | Obligatorio y único. | Los ID duplicados generan avisos de validación. |
+| Código de coste | Debe existir en la tabla maestra de códigos de coste. | Los códigos no válidos se rechazan en informes posteriores. |
+| Valor contractual | Debe ser mayor que cero. | Los resúmenes financieros permanecen vacíos hasta la corrección. |
+| Importe presupuestario | No puede ser negativo. | Los valores negativos se resaltan para revisión. |
+| Estado de orden de cambio | Solo las modificaciones aprobadas afectan al valor contractual revisado. | Las modificaciones pendientes se excluyen automáticamente. |
+| Importe facturado | No puede superar el valor contractual restante sin aviso. | La sobrefacturación se resalta mediante formato de excepción. |
+| Porcentaje de retención | Debe permanecer dentro de los límites configurados del proyecto. | Los porcentajes no válidos activan alertas de validación. |
+| Fecha de pago | Debe ser una fecha válida de informe del proyecto. | Las fechas no válidas se excluyen de los cálculos de flujo de caja. |
+| Proveedor | Debe existir en la tabla maestra de proveedores. | Se evitan errores de búsqueda mediante la validación de datos. |
+| Cobro del cliente | No puede superar el saldo de crédito pendiente. | Los cobros excesivos se señalan para conciliación. |
 
 </details>
 
 ---
 
-## La Lógica de Negocio y la Metodología
+## Soporte continuo, corrección de errores y actualizaciones del producto
 
-El control de proyectos de construcción no se trata solo de registrar costos. Se trata de entender cómo interactúan los cambios de contrato, el consumo del presupuesto, la facturación por avance, el Retainage, los pagos a contratistas y el flujo de caja a lo largo del ciclo de vida de **un solo proyecto de construcción**.
+Como producto insignia de **Theseus Workshop**, este libro se mantiene y mejora activamente. Utiliza los canales siguientes para que podamos resolver los problemas rápidamente y mantener tu flujo de trabajo funcionando sin contratiempos:
 
-Un proyecto puede verse rentable sobre el papel mientras sufre escaseces de caja. Puede permanecer dentro de su presupuesto original mientras los Change Orders aprobados ya alteraron su línea base financiera. También puede reportar obra completada sustancial mientras una porción significativa de los ingresos certificados sigue sin pagarse.
+- **Informar de un problema técnico reproducible:** [Abrir un informe de error](https://github.com/HyVoid/construction-project-management-excel/issues/new?template=bug-report.yml). Incluye el flujo afectado, la versión de Excel/el sistema operativo y los pasos para reproducirlo.
+- **Preguntar sobre el uso:** [Preguntas y respuestas de la comunidad de Theseus Workshop](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions).
+- **Sugerir una mejora o comentar un caso de uso:** [Comparte una idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas).
+- **Seguir anuncios y actualizaciones del producto:** [Actualizaciones del producto](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates).
 
-Este kit aplica cinco disciplinas prácticas de control comercial dentro de un solo libro:
+### Privacidad y ejemplos seguros
 
-1. **Conciliación de la Línea Base del Contrato:** Separa el valor del contrato original de las variaciones aprobadas para que el avance y los márgenes siempre se juzguen contra tu línea base legal actual.
-2. **Análisis de Variaciones Presupuestarias:** Monitorea el gasto planificado vs. real a nivel de Cost Code para que los oficios rentables nunca enmascaren sobrecostos ocultos dentro de paquetes individuales de subcontratación.
-3. **Control de Facturación por Avance y Retainage:** Separa la obra completada, las solicitudes certificadas, el Retainage retenido y la caja realmente recibida—eliminando errores de facturación y puntos ciegos en las cuentas por cobrar.
-4. **Pronóstico Continuo de Flujo de Caja del Proyecto:** Cruza los cobros esperados del cliente contra los pagos programados a subcontratistas para revelar las brechas de liquidez a corto plazo mientras aún tienes tiempo de actuar.
-5. **Revisión Integrada de Decisiones a Nivel de Proyecto:** Reúne las señales de contrato, presupuesto, facturación, pagos y caja en un solo dashboard de proyecto único para que sepas qué requiere atención hoy.
+No publiques información comercial confidencial de clientes, proveedores, empleados, propietarios de inmuebles, viajeros, inquilinos, transacciones, reservas, pagos u otros asuntos en Issues o Discussions públicos de GitHub. No adjuntes exportaciones contables sin anonimizar, extractos bancarios, facturas, contratos, documentos de identidad, credenciales ni conjuntos de datos operativos completos.
 
----
+Utiliza ejemplos sintéticos siempre que sea posible. Si es necesario un ejemplo real, elimina los identificadores directos e indirectos y los valores comercialmente sensibles. Por lo general, bastan los nombres de columnas, filas de ejemplo inventadas, recuentos aproximados de filas, mensajes de error exactos y los resultados esperados frente a los reales para reproducir un problema.
 
-## Otras Herramientas de Esta Serie
-
-Explora más kits de decisión en Excel ligeros y listos para usar de **[Theseus Workshop](https://theseusworkshop.com/)**:
-
-- 🎁 **[Plantilla Excel Mensual de CVR & Accruals de Construcción (Gratis · $0+ PWYW)](https://github.com/HyVoid/construction-cvr-accruals-excel-template)** — *Empieza aquí gratis:* Concilia el valor certificado, los accruals de obra no facturados, el riesgo de variaciones y los pronósticos de utilidad del EAC al cierre de mes.
-- **[construction-estimating](https://github.com/HyVoid/construction-estimating)** — Estandariza la estimación de licitaciones de construcción y transforma las estimaciones completadas en bibliotecas de costos reutilizables.
-- **[aia-construction-cost-tracker-excel](https://github.com/HyVoid/aia-construction-cost-tracker-excel)** — Compara estimaciones de construcción contra costos reales durante toda la ejecución del proyecto usando formatos estándar AIA.
-- **[residential-boq-template](https://github.com/HyVoid/residential-boq-template)** — Estima costos de construcción residencial a partir de takeoffs y precios de BOQ mientras da seguimiento a los presupuestos aprobados contra el gasto real.
-- **[Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit](https://github.com/HyVoid/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit)** — Calcula volúmenes de concreto de cimentación, áreas de encofrado, cantidades de movimiento de tierras, programaciones de doblado de acero (BBS) y valores de licitación BOQ a partir de dimensiones estructurales.
-- **[tunnel-cost-estimator-boq-excel](https://github.com/HyVoid/tunnel-cost-estimator-boq-excel)** — Estima la excavación de túneles por drill-and-blast, soporte, equipo y mano de obra en un BOQ completo.
-- **[industrial-energy-tco-calculator](https://github.com/HyVoid/industrial-energy-tco-calculator)** — Compara fuentes de energía industrial sobre una base real de TCO de ciclo de vida de energía útil.
-- **[DIN-743-Shaft-Calculations](https://github.com/HyVoid/DIN-743-Shaft-Calculations)** — Aplica los estándares de cálculo de ejes DIN 743 a las decisiones de diseño de ingeniería.
-
----
-
-## Preguntas, Comentarios y Novedades del Producto
-
-Este repositorio da soporte al **Libro de Control de Gestión de Proyectos de Construcción y Flujo de Caja**. Usa los canales siguientes para mantener separados los defectos reproducibles de las preguntas generales de uso y las ideas de producto:
-
-- **Reportar un problema técnico reproducible:** [Abrir un reporte de bug](https://github.com/HyVoid/construction-project-management-excel/issues/new?template=bug-report.yml). Incluye el flujo de trabajo afectado, el entorno de software y los pasos para reproducirlo.
-- **Hacer una pregunta de uso:** [Q&A de la comunidad de Theseus Workshop](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions).
-- **Sugerir una mejora o discutir un caso de uso:** [Compartir una idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas).
-- **Seguir los anuncios del producto:** [Novedades del Producto](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates).
-
-### Privacidad y Ejemplos Seguros
-
-No publiques información confidencial de clientes, proveedores, empleados, propietarios de inmuebles, viajeros, inquilinos, transacciones, reservas, pagos u otro tipo de información comercial confidencial en Issues o Discussions públicos de GitHub. No adjuntes exportaciones contables sin censurar, estados de cuenta bancarios, facturas, contratos, documentos de identidad, credenciales ni conjuntos de datos operativos completos.
-
-Usa ejemplos sintéticos siempre que sea posible. Si un ejemplo del mundo real es necesario, elimina los identificadores directos e indirectos y los valores comercialmente sensibles. Los nombres de columnas, las filas de muestra fabricadas, los conteos aproximados de filas, los mensajes de error exactos y los resultados esperados vs. reales suelen ser suficientes para reproducir un problema.
-
-Para cualquier demo gratuita basada en navegador, no subas datos de producción hasta que hayas revisado por tu cuenta la información actual de privacidad y manejo de datos de la demo y confirmado que su uso es apropiado. Este README no afirma que los datos del navegador se procesen solo en tu dispositivo o que nunca se transmitan o retengan.
+En cualquier demo gratuita basada en navegador, no subas datos de producción sin haber revisado por tu cuenta la información actual de privacidad y tratamiento de datos de la demo y confirmado que su uso resulta apropiado. Este README no afirma que los datos del navegador se procesen solo en tu dispositivo ni que nunca se transmitan o conserven.
 
 ## Licencia
 
-Este proyecto está licenciado bajo la **Apache License 2.0**.
+La documentación y el código fuente de la demo web en este repositorio están licenciados bajo la **Apache License 2.0** (consulta el archivo **LICENSE** adjunto para conocer todos los términos).
 
-Eres libre de usar, modificar y distribuir este libro conforme a los términos de la Apache License 2.0. Conserva el aviso de licencia y la atribución originales al redistribuir o crear obras derivadas.
-
-Para el texto completo de la licencia, consulta el archivo **LICENSE** incluido en este repositorio.
+Para conocer los términos de licencia del libro `.xlsx` comercial completo sin conexión disponible a través de Theseus Workshop, consulta la página del producto al finalizar la compra.
