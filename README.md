@@ -331,6 +331,17 @@ The workbook follows a strict **Input → Validation → Calculation → Reporti
 
 ---
 
+## About Theseus Workshop
+
+**Professional Knowledge, Made Practical.**  
+*Practical Tools. Clear Decisions. Less Repetitive Work.*
+
+This toolkit is **Made by Theseus Workshop** — a curated workshop guided by a simple creed: *Stay Curious. Choose Thoughtfully. Deliver Reliably.*
+
+Across construction and project controls, inventory and supply chain, finance and cash flow, pricing and costing, and operational planning, we turn multi-variable domain methods into lightweight, transparent tools that working teams can actually put to use.
+
+* 🧭 **Explore more practical tools:** [Theseus Workshop](https://theseusworkshop.com) | [More GitHub Repositories](https://github.com/HyVoid)
+
 ## Ongoing Support, Bug Fixes & Product Updates
 
 As a flagship **Theseus Workshop** product, this workbook is actively maintained and continuously refined based on real-world user feedback. Use the channels below so we can resolve issues quickly and keep your workflow running smoothly:
