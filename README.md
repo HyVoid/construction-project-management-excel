@@ -8,7 +8,6 @@
 ![Interactive Demo: Free in Browser](https://img.shields.io/badge/Web%20Demo-Free%20in%20Browser-217346.svg)
 ![Status: Actively Maintained Flagship](https://img.shields.io/badge/Status-Actively%20Maintained%20Flagship-0F766E.svg)
 
-<img width="1670" height="790" alt="Construction Project Management & Cash Flow Excel Dashboard Preview" src="https://github.com/user-attachments/assets/69464cda-96d1-42d0-b487-6a2776d7e7d" />
 
 **Run every construction project with big-company discipline—without paying $10,000/year for enterprise ERP software, rebuilding fragile spreadsheets from scratch on every new job, or spending weekends fixing broken formulas.**
 
